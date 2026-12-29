@@ -66,7 +66,7 @@ DevFlow is being designed around these principles:
 | Backend | Node.js, Express |
 | Repository integration | GitHub App / GitHub API |
 | Automation | GitHub Actions, YAML |
-| Containers | Docker, GitHub Container Registry (GHCR) |
+| Containers | Docker |
 | Security scanning | Snyk |
 | Database | MongoDB |
 
